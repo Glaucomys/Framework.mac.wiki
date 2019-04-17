@@ -1,5 +1,4 @@
 [General] 
-
 KissAssistVer=2.00
 
 Role=Assist
