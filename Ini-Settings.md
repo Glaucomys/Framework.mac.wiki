@@ -2,6 +2,7 @@
 
 [General]
 KissAssistVer=2.00
+
 Role=Assist
 CampRadius=35
 CampRadiusExceed=400
